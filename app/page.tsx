@@ -248,7 +248,7 @@ export default function Home() {
       <div className="container">
         {currentScreen === 'screen1' && (
           <div className="screen">
-            <h1>Heyy Miss Pokkie Master 💌</h1>
+            <h1>Heyy Miss Pookie Master 💌</h1>
             <p className="subtitle">Just wanted to check in on you...</p>
             <button onClick={() => showScreen('screen2')}>Next ➜</button>
           </div>
@@ -256,7 +256,7 @@ export default function Home() {
 
         {currentScreen === 'screen2' && (
           <div className="screen">
-            <p className="text">Kya baat... hamari yaad nahi aati kya hamari? </p>
+            <p className="text">Kya baat... hamari yaad nahi aati kya? </p>
             <div className="button-group">
               <button onClick={() => showScreen('screen3A')}>Yes</button>
               <button onClick={() => showScreen('screen3B')}>No</button>
